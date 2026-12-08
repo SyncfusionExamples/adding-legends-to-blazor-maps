@@ -17,39 +17,35 @@ This sample demonstrates legend customization using the Syncfusion [Blazor Maps]
 
 ## Prerequisites
 
-- Visual Studio 2026 or Visual Studio Code
-- .NET 10 SDK
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## How to Run the Project
+## Run with Visual Studio
 
-**Visual Studio**
+**Visual Studio 2026**:
 
-1. Clone or download this repository.
-2. Open the project file:
+* Checkout this project to a location in your disk.
+* Open the project (`AddingLegendInMap.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-   `AddingLegendInMap/AddingLegendInMap.csproj`
+**Visual Studio Code**:
 
-3. Restore NuGet packages.
-4. Build the project.
-5. Run the application using `Ctrl+F5`.
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `AddingLegendInMap.csproj` file is located.
+* Restore the project dependencies:
 
-**Visual Studio Code**
+```bash
+dotnet restore
+```
 
-1. Open the repository folder in Visual Studio Code.
-2. Open the integrated terminal.
-3. Navigate to the directory containing `.csproj` file.
-4. Restore the NuGet packages by running the following command:
-   ```bash
-   dotnet restore
-   ```
-5. Build the application by running the following command:
-   ```bash
-   dotnet build
-   ```
-6. Run the application by executing the following command:
-   ```bash
-   dotnet run
-   ```
+* Run the application:
+
+```bash
+dotnet run
+```
 
 ## Support and Feedback
 

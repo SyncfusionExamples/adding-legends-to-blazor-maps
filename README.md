@@ -2,7 +2,7 @@
 
 ## Overview
 
-This sample demonstrates legend customization using the Syncfusion [Blazor Maps](https://www.syncfusion.com/blazor-components/blazor-map) component in a hosted Blazor WebAssembly application. The implementation focuses on configuring map legends to improve data interpretation and geographic visualization. The sample illustrates how legends can be aligned, repositioned, displayed in different modes, customized with alternative icons, and selectively configured to exclude specific legend items. These capabilities help users better understand shape color mappings and geographic data rendered within the map.
+This sample demonstrates legend customization using the Syncfusion [Blazor Maps](https://www.syncfusion.com/blazor-components/blazor-map) component in a .NET 10 Blazor WebAssembly application. The implementation focuses on configuring map legends to improve data interpretation and geographic visualization. The sample illustrates how legends can be aligned, repositioned, displayed in different modes, customized with alternative icons, and selectively configured to exclude specific legend items. These capabilities help users better understand shape color mappings and geographic data rendered within the map.
 
 ## Key Features
 
@@ -17,22 +17,21 @@ This sample demonstrates legend customization using the Syncfusion [Blazor Maps]
 
 ## Prerequisites
 
-- Visual Studio 2022 or Visual Studio Code
-- .NET SDK compatible with the project's target framework
+- Visual Studio 2026 or Visual Studio Code
+- .NET 10 SDK
 
 ## How to Run the Project
 
-**Visual Studio 2022**
+**Visual Studio**
 
 1. Clone or download this repository.
-2. Open the solution file:
+2. Open the project file:
 
-   `AddingLegendInMap.sln`
+   `AddingLegendInMap/AddingLegendInMap.csproj`
 
 3. Restore NuGet packages.
-4. Set the startup project t
-5. Build the solution.
-6. Run the application using `Ctrl+F5`.
+4. Build the project.
+5. Run the application using `Ctrl+F5`.
 
 **Visual Studio Code**
 

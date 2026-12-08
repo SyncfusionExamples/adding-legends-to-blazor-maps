@@ -1,4 +1,4 @@
-using AddingLegendInMap.Client;
+using AddingLegendInMap;
 using Microsoft.AspNetCore.Components.Web;
 using Microsoft.AspNetCore.Components.WebAssembly.Hosting;
 using Syncfusion.Blazor;
